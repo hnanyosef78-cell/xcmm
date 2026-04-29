@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://xcmm-beta.vercel.app/sitemap.xml
